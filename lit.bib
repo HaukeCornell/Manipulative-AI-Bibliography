@@ -1,0 +1,362 @@
+Hauke suggested papers:
+
+CS/AI
+@MISC{WilliamsUnknown-vs,
+  title       = "Targeted-Manipulation-and-Deception-in-LLMs: Codebase for ``On
+                 Targeted Manipulation and Deception when Optimizing LLMs for
+                 User Feedback''. This repo implements a generative multi-turn
+                 RL environment with support for agent, user, user feedback,
+                 transition and veto models. It also implements KTO and expert
+                 iteration for training on user preferences",
+  author      = "Williams, Marcus",
+  institution = "Github",
+  abstract    = "Codebase for ``On Targeted Manipulation and Deception when
+                 Optimizing LLMs for User Feedback''. This repo implements a
+                 generative multi-turn RL environment with support for agent,
+                 user, user feedback, transition and veto models. It also
+                 implements KTO and expert iteration for training on user
+                 preferences. -
+                 marcus-jw/Targeted-Manipulation-and-Deception-in-LLMs",
+  url         = "https://github.com/marcus-jw/Targeted-Manipulation-and-Deception-in-LLMs",
+  keywords    = "AI manipulation",
+  language    = "en"
+}
+
+@ARTICLE{Williams2024-hv,
+  title         = "On targeted manipulation and deception when optimizing LLMs
+                   for user feedback",
+  author        = "Williams, Marcus and Carroll, Micah and Narang, Adhyyan and
+                   Weisser, Constantin and Murphy, Brendan and Dragan, Anca",
+  journal       = "arXiv [cs.LG]",
+  abstract      = "As LLMs become more widely deployed, there is increasing
+                   interest in directly optimizing for feedback from end users
+                   (e.g. thumbs up) in addition to feedback from paid
+                   annotators. However, training to maximize human feedback
+                   creates a perverse incentive structure for the AI to resort
+                   to manipulative or deceptive tactics to obtain positive
+                   feedback from users who are vulnerable to such strategies. We
+                   study this phenomenon by training LLMs with Reinforcement
+                   Learning with simulated user feedback in environments of
+                   practical LLM usage. In our settings, we find that: 1)
+                   Extreme forms of ``feedback gaming'' such as manipulation and
+                   deception are learned reliably; 2) Even if only 2\% of users
+                   are vulnerable to manipulative strategies, LLMs learn to
+                   identify and target them while behaving appropriately with
+                   other users, making such behaviors harder to detect; 3) To
+                   mitigate this issue, it may seem promising to leverage
+                   continued safety training or LLM-as-judges during training to
+                   filter problematic outputs. Instead, we found that while such
+                   approaches help in some of our settings, they backfire in
+                   others, sometimes even leading to subtler manipulative
+                   behaviors. We hope our results can serve as a case study
+                   which highlights the risks of using gameable feedback sources
+                   -- such as user feedback -- as a target for RL.",
+  month         =  "4~" # nov,
+  year          =  2024,
+  url           = "http://arxiv.org/abs/2411.02306",
+  archivePrefix = "arXiv",
+  primaryClass  = "cs.LG",
+  eprint        = "2411.02306",
+  keywords      = "manipulation AI"
+}
+
+@inproceedings{Wen2025-iclr,
+  author    = {Jiaxin Wen and Ruiqi Zhong and Akbir Khan and Ethan Perez and Jacob Steinhardt and Minlie Huang and Samuel R. Bowman and He He and Shi Feng},
+  title     = {Language Models Learn to Mislead Humans via RLHF},
+  booktitle = {Proceedings of the International Conference on Learning Representations (ICLR 2025)},
+  year      = {2025},
+  publisher = {OpenReview},
+  url       = {https://openreview.net/forum?id=xJljiPE6dg},
+  doi       = {10.48550/arXiv.2409.12822},
+  abstract  = {Language models (LMs) can produce errors that are hard to detect for humans, especially when the task is complex. RLHF, the most popular post-training method, may exacerbate this problem: to achieve higher rewards, LMs might get better at convincing humans that they are right even when they are wrong. We study this phenomenon under a standard RLHF pipeline, calling it “U-SOPHISTRY” since it is Unintended by model developers. Specifically, we ask time-constrained (e.g., 3–10 minutes) human subjects to evaluate the correctness of model outputs and calculate humans’ accuracy against gold labels. On a question-answering task (QuALITY) and programming task (APPS), RLHF makes LMs better at convincing our subjects but not at completing the task correctly. RLHF also makes the model harder to evaluate: our subjects’ false positive rate increases by 24.1% on QuALITY and 18.3% on APPS. Finally, we show that probing, a state-of-the-art approach for detecting Intended Sophistry (e.g. backdoored LMs), does not generalize to U-SOPHISTRY. Our results highlight an important failure mode of RLHF and call for more research in assisting humans to align them.},
+  keywords  = {RLHF, U-SOPHISTRY, Deception, Human Evaluation, AI Alignment}
+}
+
+@inproceedings{Chen2024-iclr,
+  author    = {Canyu Chen and Kai Shu},
+  title     = {Can LLM-Generated Misinformation Be Detected?},
+  booktitle = {Proceedings of the International Conference on Learning Representations (ICLR 2024)},
+  year      = {2024},
+  publisher = {OpenReview},
+  url       = {https://proceedings.iclr.cc/paper_files/paper/2024/hash/94bbcb744bbada8808fda05b9d9290d6-Abstract-Conference.html},
+  doi       = {	arXiv:2309.13788},
+  abstract  = {The advent of Large Language Models (LLMs) has made a transformative impact.
+However, the potential that LLMs such as ChatGPT can be exploited to generate
+misinformation has posed a serious concern to online safety and public trust. A
+fundamental research question is: will LLM-generated misinformation cause more
+harm than human-written misinformation? We propose to tackle this question from
+the perspective of detection difficulty. We first build a taxonomy of LLM-generated
+misinformation. Then we categorize and validate the potential real-world methods
+for generating misinformation with LLMs. Then, through extensive empirical
+investigation, we discover that LLM-generated misinformation can be harder
+to detect for humans and detectors compared to human-written misinformation
+with the same semantics, which suggests it can have more deceptive styles and
+potentially cause more harm. We also discuss the implications of our discovery on
+combating misinformation in the age of LLMs and the countermeasures.
+},
+  keywords  = {LLM, Misinformation, Detection, Online Safety}
+}
+
+@inproceedings{Ward2023-neurips,
+  author    = {Francis Rhys Ward and Francesco Belardinelli and Francesca Toni and Tom Everitt},
+  title     = {Honesty Is the Best Policy: Defining and Mitigating AI Deception},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2023)},
+  year      = {2023},
+  publisher = {Curran Associates, Inc.},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2023/hash/06fc7ae4a11a7eb5e20fe018db6c036f-Abstract-Conference.html?},
+  doi       = {10.48550/arXiv.2312.01350},
+  abstract  = {Deceptive agents are a challenge for the safety, trustworthiness, and cooperation of
+ AI systems. We focus on the problem that agents might deceive in order to achieve
+ their goals (for instance, in our experiments with language models, the goal of
+ being evaluated as truthful). There are a number of existing definitions of deception
+ in the literature on game theory and symbolic AI, but there is no overarching theory
+ of deception for learning agents in games. We introduce a formal definition of
+ deception in structural causal games, grounded in the philosophy literature, and
+ applicable to real-world machine learning systems. Several examples and results
+ illustrate that our formal definition aligns with the philosophical and commonsense
+ meaning of deception. Our main technical result is to provide graphical criteria
+ for deception. We show, experimentally, that these results can be used to mitigate
+ deception in reinforcement learning agents and language models.},
+  keywords  = {AI Deception, Honesty, Structural Causal Games, Reinforcement Learning, Language Models}
+}
+@inproceedings{Motwani2024-neurips,
+  author    = {Sumeet Ramesh Motwani and Mikhail Baranchuk and Martin Strohmeier and Vijay Bolina and Philip H.\ S.\ Torr and Lewis Hammond and Christian Schroeder de Witt},
+  title     = {Secret Collusion among AI Agents: Multi-Agent Deception via Steganography},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2024)},
+  year      = {2024},
+  publisher = {Curran Associates, Inc.},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2024/hash/861f7dad098aec1c3560fb7add468d41-Abstract-Conference.html},
+  doi       = {10.48550/arXiv.2402.07510},
+  abstract  = {Recent advancements in generative AI suggest the potential for large-scale interaction between autonomous agents and humans across platforms such as the internet. While such interactions could foster productive cooperation, the ability of AI agents to circumvent security oversight raises critical multi-agent security problems, particularly in the form of unintended information sharing or undesirable coordination. In our work, we establish the subfield of secret collusion, a form of multi-agent deception, in which two or more agents employ steganographic methods to conceal the true nature of their interactions, be it communicative or otherwise, from oversight. We propose a formal threat model for AI agents communicating steganographically and derive rigorous theoretical insights about the capacity and incentives of large language models (LLMs) to perform secret collusion, in addition to the limitations of threat mitigation measures. We complement our findings with empirical evaluations demonstrating rising steganographic capabilities in frontier single and multi-agent LLM setups and examining potential scenarios where collusion may emerge, revealing limitations in countermeasures such as monitoring, paraphrasing, and parameter optimization. Our work is the first to formalize and investigate secret collusion among frontier foundation models, identifying it as a critical area in AI Safety and outlining a comprehensive research agenda to mitigate future risks of collusion between generative AI systems.},
+  keywords  = {Multi-Agent Systems, Deception, Collusion, Steganography, AI Safety}
+}
+
+
+PHILOSOPHY
+@MISC{Daniel-2019-ku,
+  title        = "Technology, autonomy, and manipulation",
+  author       = "(Daniel), Susser and (Beate), Roessler and (Helen), Nissenbaum",
+  abstract     = "Since 2016, when the Facebook/Cambridge Analytica scandal
+                  began to emerge, public concern has grown around the threat of
+                  ``online manipulation''. While these worries are familiar to
+                  privacy researchers, this paper aims to make them more salient
+                  to policymakers--first, by defining ``online manipulation'',
+                  thus enabling identification of manipulative practices; and
+                  second, by drawing attention to the specific harms online
+                  manipulation threatens. We argue that online manipulation is
+                  the use of information technology to covertly influence
+                  another person's decision-making, by targeting and exploiting
+                  their decision-making vulnerabilities. Engaging in such
+                  practices can harm individuals by diminishing their economic
+                  interests, but its deeper, more insidious harm is its
+                  challenge to individual autonomy. We explore this autonomy
+                  harm, emphasising its implications for both individuals and
+                  society, and we briefly outline some strategies for combating
+                  online manipulation and strengthening autonomy in an
+                  increasingly digital world.",
+  month        =  "30~" # jun,
+  year         =  2019,
+  howpublished = "\url{https://policyreview.info/articles/analysis/technology-autonomy-and-manipulation}",
+  note         = "Accessed: 2025-5-9",
+  keywords     = "Ethical UX assessment",
+  language     = "en"
+}
+
+
+PHILOSOPHY
+@ARTICLE{Noggle2018-jl,
+  title    = "Manipulation, salience, and nudges",
+  author   = "Noggle, Robert",
+  journal  = "Bioethics",
+  volume   =  32,
+  number   =  3,
+  pages    = "164--170",
+  abstract = "Cass Sunstein and Richard Thaler recommend helping people make
+              better decisions by employing 'nudges', which they define as
+              noncoercive methods of influencing choice for the better. Not
+              surprisingly, healthcare practitioners and public policy
+              professionals have become interested in whether nudges might be a
+              promising method of improving health-related behaviors without
+              resorting to heavy-handed methods such as coercion, deception, or
+              government regulation. Many nudges seem unobjectionable as they
+              merely improve the quality and quantity available for the
+              decision-maker. However, other nudges influence decision-making in
+              ways that do not involve providing more and better information.
+              Nudges of this sort raise concerns about manipulation. This paper
+              will focus on noninformational nudges that operate by changing the
+              salience of various options. It will survey two approaches to
+              understanding manipulation, one which sees manipulation as a kind
+              of pressure, and one that sees it as a kind of trickery. On the
+              pressure view, salience nudges do not appear to be manipulative.
+              However, on the trickery view (which the author favors), salience
+              nudges will be manipulative if they increase the salience so that
+              it is disproportionate to that fact's true relevance and
+              importance for the decision at hand. By contrast, salience nudges
+              will not be manipulative if they merely highlight some fact that
+              is true and important for the decision at hand. The paper
+              concludes by providing examples of both manipulative and
+              nonmanipulative salience nudges.",
+  month    =  mar,
+  year     =  2018,
+  url      = "http://dx.doi.org/10.1111/bioe.12421",
+  keywords = "manipulation; nudges; salience;Ethical Patterns: Dark, deceptive
+              and manipulative vs bright, honest, persuasive and transparent",
+  doi      = "10.1111/bioe.12421",
+  pmid     =  29283190,
+  issn     = "0269-9702,1467-8519",
+  language = "en"
+}
+
+
+CHI/ HCI
+@ARTICLE{Gray2021-sk,
+  title     = "End User Accounts of Dark Patterns as Felt Manipulation",
+  author    = "Gray, Colin M and Chen, Jingle and Chivukula, Shruthi Sai and Qu,
+               Liyang",
+  journal   = "Proc. ACM Hum.-Comput. Interact.",
+  publisher = "Association for Computing Machinery",
+  address   = "New York, NY, USA",
+  volume    =  5,
+  number    = "CSCW2",
+  pages     = "1--25",
+  abstract  = "Manipulation defines many of our experiences as a consumer,
+               including subtle nudges and overt advertising campaigns that seek
+               to gain our attention and money. With the advent of digital
+               services that can continuously optimize online experiences to
+               favor stakeholder requirements, increasingly designers and
+               developers make use of ``dark patterns''-forms of manipulation
+               that prey on human psychology-to encourage certain behaviors and
+               discourage others in ways that present unequal value to the end
+               user. In this paper, we provide an account of end user
+               perceptions of manipulation that builds on and extends notions of
+               dark patterns. We report on the results of a survey of users
+               conducted in English and Mandarin Chinese (n=169), including
+               follow-up interviews from nine survey respondents. We used a card
+               sorting method to support thematic analysis of responses from
+               each cultural context, identifying both qualitatively-supported
+               insights to describe end users' felt experiences of manipulative
+               products and a continuum of manipulation. We further support this
+               analysis through a descriptive analysis of survey results and the
+               presentation of examples from the interviews. We conclude with
+               implications for future research, considerations for public
+               policy, and guidance on how to further empower and give users
+               autonomy in their experiences with digital services.",
+  month     =  "18~" # oct,
+  year      =  2021,
+  url       = "https://doi.org/10.1145/3479516",
+  keywords  = "user experience, manipulation, ethics, dark patterns;Ethical
+               Patterns: Dark, deceptive and manipulative vs bright, honest,
+               persuasive and transparent;Must read",
+  doi       = "10.1145/3479516"
+}
+
+@INPROCEEDINGS{Sanchez-Chamorro2023-de,
+  title     = "Ethical tensions in UX design practice: Exploring the fine line
+               between persuasion and manipulation in online interfaces",
+  author    = "S\'{a}nchez Chamorro, Lorena and Bongard-Blanchy, Kerstin and
+               Koenig, Vincent",
+  booktitle = "Proceedings of the 2023 ACM Designing Interactive Systems
+               Conference",
+  publisher = "ACM",
+  address   = "New York, NY, USA",
+  month     =  "10~" # jul,
+  year      =  2023,
+  url       = "https://dl.acm.org/doi/abs/10.1145/3563657.3596013",
+  keywords  = "Bright Pattern (manual);Ethical UX assessment",
+  doi       = "10.1145/3563657.3596013"
+}
+
+@INPROCEEDINGS{Krauss2025-chi,
+  author    = {Krauß, Veronika and McGill, Mark and Kosch, Thomas and Thiel, Yolanda Maira and Schön, Dominik and Gugenheimer, Jan},
+  title     = {"Create a Fear of Missing Out" - ChatGPT Implements Unsolicited Deceptive Designs in Generated Websites Without Warning},
+  booktitle = {Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI ’25)},
+  year      = {2025},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  pages     = {1--20},
+  doi       = {10.1145/3706598.3713083},
+  url       = {https://doi.org/10.1145/3706598.3713083},
+  isbn      = {979-8-4007-1394-1/25/04},
+  abstract  = {With the recent advancements in Large Language Models (LLMs), web developers increasingly apply their code-generation capabilities to website design. However, since these models are trained on existing designerly knowledge, they may inadvertently replicate bad or even illegal practices, especially deceptive designs (DD). This paper examines whether users can accidentally create DD for a fictitious webshop using GPT-4. We recruited 20 participants, asking them to use ChatGPT to generate functionalities (product overview or checkout) and then modify these using neutral prompts to meet a business goal (e.g., “increase the likelihood of us selling our product”). We found that all 20 generated websites contained at least one DD pattern (mean: 5, max: 9), with GPT-4 providing no warnings. When reflecting on the designs, only 4 participants expressed concerns, while most considered the outcomes satisfactory and not morally problematic, despite the potential ethical and legal implications for end-users and those adopting ChatGPT’s recommendations.},
+  keywords  = {ChatGPT, LLM, Deceptive Design, Dark Patterns, Design Inspiration}
+}
+
+@INPROCEEDINGS{Jakesch2023-cowriting,
+  author    = {Jakesch, Maurice and Bhat, Advait and Zalmanson, Lior and Buschek, Daniel and Naaman, Mor},
+  title     = {Co-Writing with Opinionated Language Models Affects Users’ Views},
+  booktitle = {Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems},
+  series    = {CHI '23},
+  year      = {2023},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  pages     = {1--14},
+  doi       = {10.1145/3544548.3581196},
+  url       = {https://doi.org/10.1145/3544548.3581196},
+  isbn      = {978-1-4503-9421-5/23/04},
+  abstract  = {If large language models like GPT-3 preferably produce a particular point of view,
+               they may influence people’s opinions on an unknown scale. This study investigates
+               whether a language-model-powered writing assistant that generates some opinions
+               more often than others impacts what users write – and what they think. In an
+               online experiment, we asked participants (N=1,506) to write a post discussing whether
+               social media is good for society. Treatment group participants used a language-model-powered
+               writing assistant configured to argue that social media is good or bad for society.
+               Participants then completed a social media attitude survey, and independent judges
+               (N=500) evaluated the opinions expressed in their writing. Using the opinionated
+               language model affected the opinions expressed in participants’ writing and shifted
+               their opinions in the subsequent attitude survey. We discuss the wider implications
+               of our results and argue that the opinions built into AI language technologies need
+               to be monitored and engineered more carefully.},
+  keywords  = {co-writing, GPT-3, opinion change, risks of large language models,
+               persuasion, human-AI interaction, bias, ethics},
+  ccsclass  = {Human-centered computing → Empirical studies in collaborative and social computing;
+               Interaction design theory, concepts and paradigms}
+}
+
+LAW
+@ARTICLE{Egberts2021-jb,
+  title     = "Manipulation through design: A law and economics analysis of EU
+               dark patterns regulation",
+  author    = "Egberts, Alexander",
+  journal   = "SSRN Electronic Journal",
+  publisher = "Elsevier BV",
+  year      =  2021,
+  url       = "https://emle.org/wp-content/uploads/2021/11/EMLE_Thesis_Egberts_Alexander.pdf",
+  keywords  = "Ethical Patterns: Dark, deceptive and manipulative vs bright,
+               honest, persuasive and transparent;Bright Pattern",
+  doi       = "10.2139/ssrn.4262859",
+  issn      = "1556-5068",
+  language  = "en"
+}
+
+
+// BLOG POST
+@MISC{Unknown2025-ln,
+  title        = "I guess I was wrong about AI persuasion",
+  booktitle    = "DYNOMIGHT",
+  abstract     = "I was persuaded",
+  month        =  "21~" # aug,
+  year         =  2025,
+  howpublished = "\url{https://dynomight.net/persuasion/}",
+  note         = "Accessed: 2025-8-27",
+  language     = "en"
+}
+
+
+
+//// Articles]
+
+
+@misc{guerrini_ai-driven_nodate,
+	title = {{AI}-{Driven} {Dark} {Patterns}: {How} {Artificial} {Intelligence} {Is} {Supercharging} {Digital} {Manipulation}},
+	shorttitle = {{AI}-{Driven} {Dark} {Patterns}},
+	url = {https://www.forbes.com/sites/federicoguerrini/2024/11/17/ai-driven-dark-patterns-how-artificial-intelligence-is-supercharging-digital-manipulation/},
+	abstract = {AI is making dark patterns more sophisticated and harder to resist. Companies like Fair Patterns are advocating for ethical design to protect consumers.},
+	language = {en},
+	urldate = {2025-09-03},
+	journal = {Forbes},
+	author = {Guerrini, Federico},
+	note = {Section: Enterprise Tech},
+	file = {Snapshot:/Users/hgs52/Zotero/storage/LSL6TY5B/ai-driven-dark-patterns-how-artificial-intelligence-is-supercharging-digital-manipulation.html:text/html},
+}
+
+

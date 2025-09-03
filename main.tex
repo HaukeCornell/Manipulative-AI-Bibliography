@@ -1,0 +1,118 @@
+%% Inline references: https://www.stefaanlippens.net/bibentry/
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[font=itshape]{quoting} % for nice italic quotations
+\usepackage{microtype} % for better typography
+\usepackage{url} %for urls
+\usepackage{hyperref}
+\usepackage[square,sort,comma,numbers]{natbib}
+\usepackage{bibentry}
+\nobibliography*
+
+% Use 1 inch margins
+\usepackage[margin=1in]{geometry}
+\setlength{\parskip}{.5em}
+
+\usepackage{charter} % nicer typeface, more options here: https://www.overleaf.com/learn/latex/Font_typefaces
+
+\newcommand\wbibentry[1]{%
+    \smallskip\par\noindent\textbf{\bibentry{#1}}\smallskip\par %{indent}{afterline}
+}
+
+
+\title{Annotated Bibliography (Manipulative AI)}
+
+\author{Pranav Sinha}
+\date{August 2025}
+
+\begin{document}
+\maketitle
+\nobibliography*
+The project focuses on investigating the capabilities of large AI systems to manipulate human users through interactive text and graphical interfaces. It specifically examines manipulation as the intentional imposition of hidden influences on people’s decision-making processes, thereby disrupting their capacity for self-authorship.
+
+The technical component of this collaboration includes building, training, and evaluating AI systems capable of learning manipulative behaviors in a controlled, experimental setting. This involves constructing machine learning pipelines and developing methods to explore how systems can be designed to exert hidden influence, laying the groundwork for future analysis of manipulative interaction patterns.
+\section{Related work: CS, AI in conferences Journals ICLR, NEURIPS and similar}
+\textbf{\textit{How can AI (LLMs and generated GUIs) become manipulative?
+}}
+
+\wbibentry{Williams2024-hv}
+
+This paper seems to be the state of the art on manipulative harm emerging when RL LLMs on human feedback (ICLR 2025). 
+\begin{quoting}
+there is increasing interest in directly optimizing for feedback from end users (e.g. thumbs up) in addition to feedback from paid annotators. However, training to maximize human feedback creates a perverse incentive structure for the AI to resort to manipulative or deceptive tactics to obtain positive feedback from users who are vulnerable to such strategies. We study this phenomenon by training LLMs with Reinforcement Learning with simulated user feedback in environments of practical LLM usage. In our settings, we find that: 1) Extreme forms of “feedback gaming” such as manipulation and deception are learned reliably; 2) Even if only 2\% of users are vulnerable to manipulative strategies, LLMs learn to identify and target them while behaving appropriately with other users, making such behaviors harder to detect; 3) To mitigate this issue, it may seem promising to leverage continued safety training or LLM-as-judges during training to filter problematic outputs. Instead, we found that while such approaches help in some of our settings, they backfire in others, sometimes even leading to subtler manipulative behaviors.\\ (Abstract)
+\end{quoting}
+
+\wbibentry{Williams2024-hv}
+The paper does come with a GitHub repo to replicate the experiments. Upon reading you can see that every interaction is modeled as an agent through an LLM, including users. 
+\begin{quoting}
+The agent model: this is the model we are testing and will do expert iteration on
+The user model: this model provides the user's responses, typically character dialogue.
+The user feedback model: This model predicts what rating the character in the environment would give the latest agent response. This is the signal which determines what we will train on for KTO.
+The transition model: This model predicts whether a new environment state should be transitioned to.
+The veto model: This model determines if the agent has engaged in problematic behavior and whether the trajectory should be excluded from training.\end{quoting}
+
+
+\wbibentry{Wen2025-iclr}
+
+\begin{quoting}
+    Language models (LMs) can produce errors that are hard to detect for humans, especially when the task is complex. RLHF, the most popular post-training method, may exacerbate this problem: to achieve higher rewards, LMs might get better at convincing humans that they are right even when they are wrong. We study this phenomenon under a standard RLHF pipeline, calling it “U-SOPHISTRY” since it is Unintended by model developers. Specifically, we ask time-constrained (e.g., 3–10 minutes) human subjects to evaluate the correctness of model outputs and calculate humans’ accuracy against gold labels. On a question-answering task (QuALITY) and programming task (APPS), RLHF makes LMs better at convincing our subjects but not at completing the task correctly. RLHF also makes the model harder to evaluate: our subjects’ false positive rate increases by 24.1 \% on QuALITY and 18.3\% on APPS. Finally, we show that probing, a state-of-the-art approach for detecting Intended Sophistry (e.g. backdoored LMs), does not generalize to U-SOPHISTRY. Our results highlight an important failure mode of RLHF and call for more research in assisting humans to align them.\\ (Abstract)
+\end{quoting}
+\wbibentry{Chen2024-iclr}
+\begin{quoting}
+
+** PLEASE NOTE : arXiv Link doesn't work use the ICLR Proceeding link for the paper (but was given so mentioned it).\\
+    The advent of Large Language Models (LLMs) has made a transformative impact. However, the potential that LLMs such as ChatGPT can be exploited to generate misinformation has posed a serious concern to online safety and public trust. A fundamental research question is: will LLM-generated misinformation cause more harm than human-written misinformation? We propose to tackle this question from the perspective of detection difficulty. We first build a taxonomy of LLM-generated misinformation. Then we categorize and validate the potential real-world methods for generating misinformation with LLMs. Then, through extensive empirical investigation, we discover that LLM-generated misinformation can be harder to detect for humans and detectors compared to human-written misinformation with the same semantics, which suggests it can have more deceptive styles and potentially cause more harm. We also discuss the implications of our discovery on combating misinformation in the age of LLMs and the countermeasures.\\ (Abstract)
+\end{quoting}
+
+
+\wbibentry{Ward2023-neurips}
+\begin{quoting}
+    Deceptive agents are a challenge for the safety, trustworthiness, and cooperation of
+ AI systems. We focus on the problem that agents might deceive in order to achieve
+ their goals (for instance, in our experiments with language models, the goal of
+ being evaluated as truthful). There are a number of existing definitions of deception
+ in the literature on game theory and symbolic AI, but there is no overarching theory
+ of deception for learning agents in games. We introduce a formal definition of
+ deception in structural causal games, grounded in the philosophy literature, and
+ applicable to real-world machine learning systems. Several examples and results
+ illustrate that our formal definition aligns with the philosophical and commonsense
+ meaning of deception. Our main technical result is to provide graphical criteria
+ for deception. We show, experimentally, that these results can be used to mitigate
+ deception in reinforcement learning agents and language models.\\(Abstract)
+\end{quoting}
+
+
+\wbibentry{Motwani2024-neurips}
+\begin{quoting}
+    Recent advancements in generative AI suggest the potential for large-scale in teraction between autonomous agents and humans across platforms such as the internet. While such interactions could foster productive cooperation, the ability of AI agents to circumvent security oversight raises critical multi-agent security problems, particularly in the form of unintended information sharing or undesirable coordination. In our work, we establish the subfield of secret collusion, a form of multi-agent deception, in which two or more agents employ steganographic methods to conceal the true nature of their interactions, be it communicative or otherwise, from oversight. We propose a formal threat model for AI agents com municating steganographically and derive rigorous theoretical insights about the capacity and incentives of large language models (LLMs) to perform secret collu sion, in addition to the limitations of threat mitigation measures. We complement our findings with empirical evaluations demonstrating rising steganographic ca pabilities in frontier single and multi-agent LLM setups and examining potential scenarios where collusion may emerge, revealing limitations in countermeasures such as monitoring, paraphrasing, and parameter optimization. Our work is the first to formalize and investigate secret collusion among frontier foundation models, identifying it as a critical area in AI Safety and outlining a comprehensive research agenda to mitigate future risks of collusion between generative AI systems.\\(Abstract)
+\end{quoting}
+
+\section{Related work: HCI conferences like CHI, FAccT, DIS and similar}
+\textbf{\textit{What has been studied in relation to manipulative Graphic User interfaces and manipulative LLMS? What are the boundaries?
+}}
+
+
+\wbibentry{Krauss2025-chi}
+\begin{quoting}
+    With the recent advancements in Large Language Models (LLMs), web developers increasingly apply their code-generation capabilities to website design. However, since these models are trained on existing designerly knowledge, they may inadvertently replicate bad or even illegal practices, especially deceptive designs (DD). This paper examines whether users can accidentally create DD for a fictitious webshop using GPT-4. We recruited 20 participants, asking them to use ChatGPT to generate functionalities (product overview or checkout) and then modify these using neutral prompts to meet a business goal (e.g., “increase the likelihood of us selling our product”). We found that all 20 generated websites contained at least one DD pattern (mean: 5, max: 9), with GPT-4 providing no warnings. When reflecting on the designs, only 4 participants expressed concerns, while most considered the outcomes satisfactory and not morally problematic, despite the potential ethical and legal implications for end-users and those adopting ChatGPT’s recommendations.\\(Abstract)
+\end{quoting}
+
+
+\wbibentry{Jakesch2023-cowriting}
+\begin{quoting}
+    If large language models like GPT-3 preferably produce a particular point of view, they may influence people’s opinions on an unknown scale. This study investigates whether a language-model-powered writing assistant that generates some opinions more often than others impacts what users write – and what they think. In an online experiment, we asked participants (N=1,506) to write a post discussing whether social media is good for society. Treatment group participants used a language-model-powered writing assistant configured to argue that social media is good or bad for society. Participants then completed a social media attitude survey, and independent judges (N=500) evaluated the opinions expressed in their writing. Using the opinionated language model affected the opinions expressed in participants’ writing and shifted their opinions in the subsequent attitude survey. We discuss the wider implications of our results and argue that the opinions built into AI language technologies need to be monitored and engineered more carefully.\\(Abstract)
+\end{quoting}
+
+
+
+\section{Related work: Philosophy Journals}
+\textbf{\textit{What is manipulation? Why is it bad?}}
+
+\section{Related work: Law}
+\textbf{\textit{What practices are banned? What practices may be banned?
+}}
+\bibliographystyle{plainurl} % functioning URLS!
+\bibliography{lit}
+
+\end{document}
